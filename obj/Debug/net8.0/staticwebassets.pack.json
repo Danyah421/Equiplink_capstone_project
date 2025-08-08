@@ -1,0 +1,373 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\EquipLink.bundle.scp.css",
+      "PackagePath": "staticwebassets\\EquipLink.t29ew5bury.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\css\\custom.css",
+      "PackagePath": "staticwebassets\\css\\custom.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\images\\bg.jpg",
+      "PackagePath": "staticwebassets\\images\\bg.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\images\\def.png",
+      "PackagePath": "staticwebassets\\images\\def.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\images\\default.png",
+      "PackagePath": "staticwebassets\\images\\default.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\images\\e1.png",
+      "PackagePath": "staticwebassets\\images\\e1.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\images\\e2.jpg",
+      "PackagePath": "staticwebassets\\images\\e2.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\3f67f0f0-ad0c-4722-8d59-59435856c6bc.jpg",
+      "PackagePath": "staticwebassets\\uploads\\3f67f0f0-ad0c-4722-8d59-59435856c6bc.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\56b939fb-7b95-40c4-8685-dc0488aed2c3.png",
+      "PackagePath": "staticwebassets\\uploads\\56b939fb-7b95-40c4-8685-dc0488aed2c3.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\8ad33737-20b8-43b3-8813-8d26a51bdff5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8ad33737-20b8-43b3-8813-8d26a51bdff5.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\c7bc9ff6-6789-4d39-b56c-aa1b152ba6ba.png",
+      "PackagePath": "staticwebassets\\uploads\\c7bc9ff6-6789-4d39-b56c-aa1b152ba6ba.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\c854fece-1747-4803-b364-82ec9c1b62df.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c854fece-1747-4803-b364-82ec9c1b62df.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\d3b33ccd-7416-427e-8cd4-633b36252aab.png",
+      "PackagePath": "staticwebassets\\uploads\\d3b33ccd-7416-427e-8cd4-633b36252aab.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\d461b3ab-da4f-44fe-9f59-f50a351307b5.png",
+      "PackagePath": "staticwebassets\\uploads\\d461b3ab-da4f-44fe-9f59-f50a351307b5.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\dummy-slug-2025-07-03-6866b119e4e7f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\dummy-slug-2025-07-03-6866b119e4e7f.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e1.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e1.png",
+      "PackagePath": "staticwebassets\\uploads\\e1.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e10.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e10.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e2.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e3.png",
+      "PackagePath": "staticwebassets\\uploads\\e3.png"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e4.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e5.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e6.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e7.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e8.jpg"
+    },
+    {
+      "Id": "E:\\Hamdi_Work\\EquipLink\\EquipLink\\wwwroot\\uploads\\e9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e9.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EquipLink.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EquipLink.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EquipLink.props",
+      "PackagePath": "build\\EquipLink.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EquipLink.props",
+      "PackagePath": "buildMultiTargeting\\EquipLink.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EquipLink.props",
+      "PackagePath": "buildTransitive\\EquipLink.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
